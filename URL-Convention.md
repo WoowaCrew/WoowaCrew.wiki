@@ -1,2 +1,2 @@
 ### InfoController
-* /info/library : Info page 이동 (GET)
+* `/info/library` : Info page 이동 (GET)
