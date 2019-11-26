@@ -1,13 +1,13 @@
 github에서 얻을 수 있는 정보  
  {
-  "login":"vsh123",
-  "id":32254689,
-  "node_id":"MDQ6VXNlcjMyMjU0Njg5",
-  "avatar_url":"https:\/\/avatars3.githubusercontent.com\/u\/32254689?v=4",
-  "gravatar_id":"",
-  "url":"https:\/\/api.github.com\/users\/vsh123",
-  "html_url":"https:\/\/github.com\/vsh123",
-  "followers_url":"https:\/\/api.github.com\/users\/vsh123\/followers",
+  "login":"vsh123", 
+  "id":32254689, 
+  "node_id":"MDQ6VXNlcjMyMjU0Njg5", 
+  "avatar_url":"https:\/\/avatars3.githubusercontent.com\/u\/32254689?v=4", 
+  "gravatar_id":"", 
+  "url":"https:\/\/api.github.com\/users\/vsh123", 
+  "html_url":"https:\/\/github.com\/vsh123", 
+  "followers_url":"https:\/\/api.github.com\/users\/vsh123\/followers", 
   "following_url":"https:\/\/api.github.com\/users\/vsh123\/following{
     \/other_user
   }",
