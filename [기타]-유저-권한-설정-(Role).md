@@ -8,3 +8,9 @@ Degree (기수를 관리하는 엔티티 클래스)
 * (2) : 우테코 2기
 * ... 
 
+기수가 늘어나면 아래처럼 데이터를 추가한다.
+* resources -> data.sql
+
+```
+INSERT INTO DEGREE (id, number) VALUES (1, 0)
+```
