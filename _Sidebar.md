@@ -1,1 +1,0 @@
-## [데일리](https://github.com/WoowaCrew/WoowaCrew/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC)
