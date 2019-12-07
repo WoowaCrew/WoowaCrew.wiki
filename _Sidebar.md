@@ -4,7 +4,7 @@
 
 ## 기능 목록
 ### 게시판
-* [공통](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D%5D-%EA%B2%8C%EC%8B%9C%ED%8C%90---%EA%B3%B5%ED%86%B5%EB%B6%80%EB%B6%84)
+* [공통](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D%5D-%EA%B2%8C%EC%8B%9C%ED%8C%90-(%EA%B3%B5%ED%86%B5))
 * [전체 카테고리](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D%5D-%EA%B2%8C%EC%8B%9C%ED%8C%90-(%EC%A0%84%EC%B2%B4-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC))
 
 ### 유저
