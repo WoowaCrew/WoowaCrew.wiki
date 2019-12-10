@@ -1,18 +1,19 @@
 # Spring Security In WoowaCrew
 
 ### build.gradle
-
+```java
     implementation 'org.springframework.boot:spring-boot-starter-security'
     implementation 'org.thymeleaf.extras:thymeleaf-extras-springsecurity5:3.0.4.RELEASE'
     testImplementation 'org.springframework.security:spring-security-test'
-
+```
 ## Spring Security Flow
 
 Spring Security는 다음과 같이 필터체인을 이용하여 사용자의 요청에 대해서 처리 및 응답한다.
 
+![](https://user-images.githubusercontent.com/32254689/70496178-144bc680-1b52-11ea-897a-76148d764235.png)
 
 또한 Spring Security의 기본적인 필터체인들은 다음과 등록되어 있다.
-
+```
     1. SecurityContextPersistenceFilter
     
     SecurityContextRepository 에서 SecurityContext 를 로딩하거나 SecurityContextRepository 로 SecurityContext 를 저장하는 역할을 한다.SecurityContext 란 사용자의 보호및 인증된 세션을 의미한다.
@@ -60,6 +61,7 @@ Spring Security는 다음과 같이 필터체인을 이용하여 사용자의 �
     
     
     출처: https://springsource.tistory.com/80 [Rednics Blog]
+```
 
 ### WoowaCrew Authorization Flow
 
@@ -67,7 +69,7 @@ Spring Security는 다음과 같이 필터체인을 이용하여 사용자의 �
 
 전체적인 흐름은 다음과 같다.
 
-![Spring%20Security%20In%20WoowaCrew/1.png](Spring%20Security%20In%20WoowaCrew/1.png)
+![](https://user-images.githubusercontent.com/32254689/70496230-3e04ed80-1b52-11ea-8271-182766f07070.png)
 
     1. 사용자가 /login/github으로 접속 요청을 한다.
     
@@ -77,7 +79,7 @@ Spring Security는 다음과 같이 필터체인을 이용하여 사용자의 �
     
     4. Github Auth Server는 사용자에게 code와 함께 어플리케이션의 Redirect Url을 리턴한다.
 
-![Spring%20Security%20In%20WoowaCrew/5.png](Spring%20Security%20In%20WoowaCrew/5.png)
+![](https://user-images.githubusercontent.com/32254689/70496272-5e34ac80-1b52-11ea-8f98-ad9349d9fc8b.png)
 
     5. 사용자는 (4)의 Redirect Url로 code와 함께 요청을 한다.
     
@@ -105,7 +107,8 @@ WoowaCrew의 권한은 4가지로 나눠져 있으며 다음과 같다.
 
 권한 정책은 `AbstractSecurityConfig` 에 등록되어 있으며 주요 내용은 다음과 같다.
 
-    		@Override
+```java
+    	@Override
         public void configure(WebSecurity web) throws Exception {
             //정적 페이지는 무시한다.
             web.ignoring()
@@ -138,6 +141,7 @@ WoowaCrew의 권한은 4가지로 나눠져 있으며 다음과 같다.
             http
                     .addFilterBefore(socialLoginFilter(), UsernamePasswordAuthenticationFilter.class);
         }
+```
 
 ## Test
 
@@ -146,7 +150,7 @@ WoowaCrew의 권한은 4가지로 나눠져 있으며 다음과 같다.
 **테스트 불가능한 부분**
 
 - 인수테스트
-    - ****oauth를 통해 인증을 받는 부분 : valid한 code를 생성할 수 없기 때문에 인수테스트를 진행하기 힘들다.
+    - **oauth를 통해 인증을 받는 부분** : valid한 code를 생성할 수 없기 때문에 인수테스트를 진행하기 힘들다.
 - 클래스
     - AccesToken
 - 메소드
@@ -162,7 +166,8 @@ WoowaCrew의 권한은 4가지로 나눠져 있으며 다음과 같다.
 
 - `SocialLoginTestFilter` : Production code의 `SocialLoginFilter`를 상속받아 `attemptAuthentication()` 를 오버라이딩
 
-    		@Override
+```java
+    	@Override
         public Authentication attemptAuthentication(HttpServletRequest request, HttpServletResponse response) throws AuthenticationException, IOException, ServletException {
             //권한과 oauthId를 임의로 입력 받는다.
     				String role = request.getParameter("role");
@@ -170,11 +175,13 @@ WoowaCrew의 권한은 4가지로 나눠져 있으며 다음과 같다.
     
             return super.getAuthenticationManager().authenticate(new SocialPreAuthorizationToken(role, oauthId));
         }
+```
 
 - `TestLoginProvider` : Production code의 `SocialLoginAuthenticationProvider` 를 상속받아 `authenticate()` 를 오버라이딩
 
+```java
     		//SocialLoginTestFilter에서 입력받은 role과 oauthId를 통해 임의로 유저를 생성하여 저장한다.
-    		@Override
+    	@Override
         public Authentication authenticate(Authentication authentication) throws AuthenticationException {
             Degree degree = degreeRepository.findByNumber(Degree.NONE_DEGREE)
                     .orElseThrow(IllegalArgumentException::new);
@@ -190,9 +197,11 @@ WoowaCrew의 권한은 4가지로 나눠져 있으며 다음과 같다.
             UserContext userContext = new ModelMapper().map(user, UserContext.class);
             return new SocialPostAuthorizationToken(userContext, userContext, Arrays.asList(new SimpleGrantedAuthority(userRole.toString())));
         }
+```
 
 - `SecurityConfig` : Production code의 `SecurityConfig` 대신 위에서 정의한 `SocialLoginTestFilter`, `TestLoginProvider` 를 등록해준다.
 
+```java
     @Configuration
     @EnableWebSecurity
     @EnableGlobalMethodSecurity(prePostEnabled = true)
@@ -217,9 +226,11 @@ WoowaCrew의 권한은 4가지로 나눠져 있으며 다음과 같다.
                     .authenticationProvider(testLoginProvider);
         }
     }
+```
 
 - `CommonTestController`  : 4가지 권한에 맞춰 유저의 Cookie를 발급해주는 Controller
 
+```java
     @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
     public class CommonTestController {
         @Autowired
@@ -257,11 +268,13 @@ WoowaCrew의 권한은 4가지로 나눠져 있으며 다음과 같다.
             return cookie[0];
         }
     }
+```
 
 **사용예시**
 
 `AdminControllerTest`
 
+```java
     @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
     //CommonTestController를 상속받는다
     class AdminControllerTest extends CommonTestController {
@@ -301,3 +314,4 @@ WoowaCrew의 권한은 4가지로 나눠져 있으며 다음과 같다.
                     });
         }
     }
+```
