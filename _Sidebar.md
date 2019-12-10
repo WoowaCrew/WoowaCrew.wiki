@@ -40,3 +40,4 @@
 * [배포 스크립트](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%ED%83%80%5D-%EB%B0%B0%ED%8F%AC-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8)
 * [Oauth (github에서 얻을 수 있는 정보)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%ED%83%80%5D-oauth-(github%EC%97%90%EC%84%9C-%EC%96%BB%EC%9D%84-%EC%88%98-%EC%9E%88%EB%8A%94-%EC%A0%95%EB%B3%B4))
 * [유저 권한 설정 (Role)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%ED%83%80%5D-%EC%9C%A0%EC%A0%80-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95-(Role))
+* [Spring Security WoowaCrew](https://github.com/WoowaCrew/WoowaCrew/wiki/Spring-Security-In-WoowaCrew)
