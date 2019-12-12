@@ -29,6 +29,7 @@
 * [2019.12.09(월) - Planning Poker](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%5D-2019.12.09(%EC%9B%94))
 * [2019.12.10(화) - 코드 리뷰](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%5D-2019.12.10(%ED%99%94))
 * [2019.12.11(수)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%5D-2019.12.11(%EC%88%98))
+* [2019.12.12(목)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%5D-2019.12.12(%EB%AA%A9))
 
 ## 회의록
 * [1주차 - 2019.12.06(금)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%ED%9A%8C%EC%9D%98%5D-2019.12.06(%EA%B8%88))
