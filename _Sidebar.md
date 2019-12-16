@@ -48,3 +48,4 @@
 * [유저 권한 설정 (Role)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%ED%83%80%5D-%EC%9C%A0%EC%A0%80-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95-(Role))
 * [Spring Security WoowaCrew](https://github.com/WoowaCrew/WoowaCrew/wiki/Spring-Security-In-WoowaCrew)
 * [WoowaCrew CI/CD 프로세스](https://github.com/WoowaCrew/WoowaCrew/wiki/WoowaCrew-CI---CD)
+* [gradle 테스트 폴더 분리](https://github.com/WoowaCrew/WoowaCrew/wiki/gradle-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%8F%B4%EB%8D%94-%EB%B6%84%EB%A6%AC)
