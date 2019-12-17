@@ -33,6 +33,7 @@
 
 ### 4주차
 * [2019.12.16(월)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%5D-2019.12.16(%EC%9B%94))
+* [2019.12.17(화)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%5D-2019.12.17(%ED%99%94))
 
 ## 회의록
 * [2주차 - 2019.12.06(금)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%ED%9A%8C%EC%9D%98%5D-2019.12.06(%EA%B8%88))
