@@ -35,6 +35,7 @@
 * [2019.12.16(월)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%5D-2019.12.16(%EC%9B%94))
 * [2019.12.17(화)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%5D-2019.12.17(%ED%99%94))
 * [2019.12.18(수)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%5D-2019.12.18(%EC%88%98))
+* [2019.12.19(목)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%5D-2019.12.19(%EB%AA%A9))
 
 ## 회의록
 * [2주차 - 2019.12.06(금)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%ED%9A%8C%EC%9D%98%5D-2019.12.06(%EA%B8%88))
@@ -43,6 +44,7 @@
 ## 이슈
 * [2019.11.27(수)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EC%9D%B4%EC%8A%88%5D-2019.11.27(%EC%88%98))
 * [2019.12.02(월)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EC%9D%B4%EC%8A%88%5D-2019.12.02(%EC%9B%94))
+* [2019.12.19(목)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EC%9D%B4%EC%8A%88%5D-2019.12.19(%EB%AA%A9)---%EB%82%B4%EC%9D%BC-%EB%8D%B0%EB%AA%A8-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A7%84%ED%96%89%ED%95%A0%EA%B9%8C%3F)
 
 ## 기타
 * [배포 스크립트](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%ED%83%80%5D-%EB%B0%B0%ED%8F%AC-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8)
