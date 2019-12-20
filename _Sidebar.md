@@ -54,3 +54,4 @@
 * [WoowaCrew CI/CD 프로세스](https://github.com/WoowaCrew/WoowaCrew/wiki/WoowaCrew-CI---CD)
 * [gradle 테스트 폴더 분리](https://github.com/WoowaCrew/WoowaCrew/wiki/gradle-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%8F%B4%EB%8D%94-%EB%B6%84%EB%A6%AC)
 * [Spring rest docs](https://github.com/WoowaCrew/WoowaCrew/wiki/Spring-rest-docs)
+* [검색 기능 추가하기](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%ED%83%80%5D-%EA%B2%80%EC%83%89-%EC%A0%81%EC%9A%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
