@@ -12,7 +12,7 @@
 
 ![CI 목표 구조](https://user-images.githubusercontent.com/30178507/70758858-a25cc280-1d87-11ea-840c-197c6c1430a9.png)
 
-## 현실
+## 1차 시도
 
 > 2019.12.13 (금) 기준
 
@@ -27,6 +27,24 @@
 ### 현재 구조
 
 ![스크린샷, 2019-12-13 09-13-40](https://user-images.githubusercontent.com/30178507/70759187-e2707500-1d88-11ea-97db-2cae52b4285e.png)
+
+## 2차 시도
+
+> 2019.12.24 (화) 기준
+
+### sonarqube 포기
+
+jenkins CI와 sonarqube를 함께 연동하여 PR 브랜치에 대한 정적 분석을 시도하였다. 단, 다음 2가지 문제로 현재는 포기한 상태이다.
+
+1. Jenkins Job으로 정적분석 실행시 sonarqube가 메모리를 너무 많이 잡아먹는 문제 발생
+
+Jenkins 실행시 `./gradlew clean classes`로 classes 파일을 만든 후 정적분석을 실행하도록 Jenkins Job을 설계하였다. 이는 sonarqube가 `.java`파일 뿐만 아니라 `.class`파일까지 분석하기 때문이다. 때문에 sonar-project.properties에서 `sonar.java.binaries`에 class 파일의 위치를 지정해줘야했다.
+
+이렇게 class 파일들을 만들어 낸 후 sonarqube가 정적분석을 시도한다. 하지만 이 때 너무나도 많은 메모리를 잡아먹는 것이 확인되었다. 오죽하면 위 Job이 실행될 때 Jenkins가 띄워진 EC2가 느려지면서 결국 Jenkins가 다운되는 현상까지 나타났다.
+
+class 파일 만들어내는 것과 sonarqube 정적 분석을 분리하는 것도 하나의 방법이 될 수 있겠지만 Job에서 다른 Job으로 어떻게 trigger를 보내는 지는 아직 확인하지 못했다.
+
+2. PR 브랜치 대상 정적분석 실패
 
 ### 감사의 말
 
