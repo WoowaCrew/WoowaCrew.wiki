@@ -55,7 +55,7 @@
 * [Oauth (github에서 얻을 수 있는 정보)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%ED%83%80%5D-oauth-(github%EC%97%90%EC%84%9C-%EC%96%BB%EC%9D%84-%EC%88%98-%EC%9E%88%EB%8A%94-%EC%A0%95%EB%B3%B4))
 * [유저 권한 설정 (Role)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%ED%83%80%5D-%EC%9C%A0%EC%A0%80-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95-(Role))
 * [Spring Security WoowaCrew](https://github.com/WoowaCrew/WoowaCrew/wiki/Spring-Security-In-WoowaCrew)
-* [WoowaCrew CI/CD 프로세스](https://github.com/WoowaCrew/WoowaCrew/wiki/WoowaCrew-CI---CD)
+* [WoowaCrew CI/CD 프로세스](https://github.com/WoowaCrew/WoowaCrew/wiki/WoowaCrew-CI---CD-%EC%A7%84%ED%96%89%EA%B8%B0)
 * [gradle 테스트 폴더 분리](https://github.com/WoowaCrew/WoowaCrew/wiki/gradle-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%8F%B4%EB%8D%94-%EB%B6%84%EB%A6%AC)
 * [Spring rest docs](https://github.com/WoowaCrew/WoowaCrew/wiki/Spring-rest-docs)
 * [검색 기능 추가하기](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%ED%83%80%5D-%EA%B2%80%EC%83%89-%EC%A0%81%EC%9A%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
