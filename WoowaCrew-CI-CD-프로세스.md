@@ -13,6 +13,9 @@ CI용 EC2는 docker를 활용하여 Jenkins를 실행하고 있습니다. (포�
 release 브랜치에 새롭게 push 되었을 때 다음과 같은 작업으로 CI/CD가 진행됩니다.
 
 1. Jenkins의 woowacrew-prod가 변화를 감지하여 작동한다.
-2. woowacrew-prod
+2. woowacrew-prod에서 woowacrew 프로젝트의 release 브랜치 소스코드를 build한다.
+3. build해서 도출된 jar 파일을 배포용 EC2의 `/home/ubuntu/woowacrew/app`위치에 전달한다.
+4. 배포용 EC2의 `/home/ubuntu/woowacrew`에 위치한 배포용 스크립트인 `deploy.sh`를 실행하여 jar를 배포한다.
 
 ## 설정파일 관리
+
