@@ -19,6 +19,30 @@ release 브랜치에 새롭게 push 되었을 때 다음과 같은 작업으로 
 
 ## 설정파일 관리
 
-DB url, username, password, github oauth id, secret 등은 github에 공개하면 보안상 문제가 생길 수 있는 민감정보이다.
+DB url, username, password, github oauth id, secret 등은 github에 공개하면 보안상 문제가 생길 수 있는 민감정보입니다.
 
-Spring에서 
+이 정보들을 보안상 문제가 되지 않게 감추는 방법을 다음과 같이 생각해보았습니다.
+
+1. spring cloud config
+
+[공식문서 참고](https://cloud.spring.io/spring-cloud-config/multi/multi__spring_cloud_config_server.html)
+
+[사용 블로그 참고](https://cheese10yun.github.io/spring-cloud-config/)
+
+config용 repo를 따로 두어 설정용 파일을 관리하는 방법.
+
+한 번은 해보고 싶은 방법이지만 해본적이 없고 시간상 적절하지 않다고 판단하여 인덱스만 잡아둠.
+
+2. 환경변수 적용
+
+application.yml에서 시스템에 설정된 환경변수를 읽을 수 있도록 지원합니다.
+
+[환경변수 적용 참고](https://stackoverflow.com/questions/23027315/does-application-yml-support-environment-variables)
+
+이 방법을 우선적으로 적용하려 했으나 무슨이유인지 환경변수를 적용하지 못하는 문제가 발생했습니다.
+
+현재 생각나는 이유는 jar를 만들때 환경변수가 적용되어야하기 때문으로 파악하고 있습니다.
+
+3. CI 프로세스 적용 시 민감 정보를 설정하는 파일을 함께 관리
+
+현재 이 방법을 사용하고 있습니다.
