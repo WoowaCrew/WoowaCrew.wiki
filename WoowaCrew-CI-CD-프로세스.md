@@ -46,3 +46,11 @@ application.yml에서 시스템에 설정된 환경변수를 읽을 수 있도�
 3. CI 프로세스 적용 시 민감 정보를 설정하는 파일을 함께 관리
 
 현재 이 방법을 사용하고 있습니다.
+
+현재 CI용 EC2에서 docker를 활용하여 Jenkins를 실행하고 있습니다. 여기서 docker volume을 활용하여 Jenkins가 소스코드를 작업하는 공간에 민감 정보를 담고 있는 `application-production.yml`과 `github.yml`을 관리하는 방법입니다.
+
+![](https://user-images.githubusercontent.com/30178507/71402405-1e9cb300-2670-11ea-9125-a6cfa52c2cdc.png)
+
+위와 같이 jenkins의 woowacrew-prod job을 관리하는 workspace에 `application-production.yml`과 `github.yml`을 관리하고 있습니다.
+
+이를 통해 woowacrew-prod 잡이 빌드할 때 `application-production.yml`과 `github.yml`을 함께 jar에 빌드하여 production 관련 설정을 적용할 수 있게 됩니다.
