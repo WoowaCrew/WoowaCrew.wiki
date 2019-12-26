@@ -19,3 +19,6 @@ release 브랜치에 새롭게 push 되었을 때 다음과 같은 작업으로 
 
 ## 설정파일 관리
 
+DB url, username, password, github oauth id, secret 등은 github에 공개하면 보안상 문제가 생길 수 있는 민감정보이다.
+
+Spring에서 
