@@ -97,7 +97,7 @@ docker run은 컨테이너를 실행하기 위한 방법이다. 기존에 있는
 ※ woowacrew_db 실행 `mysql:8.0.18`
 
 ```
-docker run -d -p 3306:3306 \
+sudo docker run -d -p 3306:3306 \
 	--name woowacrew_db \
 	-e MYSQL_ROOT_PASSWORD=<root 패스워드> \
 	-e MYSQL_USER=<user> \
@@ -130,7 +130,7 @@ mysql image 참고: [https://hub.docker.com/_/mysql](https://hub.docker.com/_/my
 외부에서 도커 컨테이너에 직접 명령을 실행하기 위한 명령이다. 주로 docker 컨테이너의 bash에 접근하기 위해 사용했다.
 
 ```
-docker exec -it woowacrew_db bash
+sudo docker exec -it woowacrew_db bash
 ```
 
 위 같은 명령으로 woowacrew_db 컨테이너의 bash 셀에 접근할 수 있다. woowacrew_db는 mysql 컨테이너이므로 mysql cli를 직접 실행할 수 있다.
@@ -145,4 +145,19 @@ docker exec -it woowacrew_db bash
 
 pseudo-TTY를 할당하는 옵션
 
-3. 
+3. `docker start`
+
+정지된 docker 컨테이너를 실행하는 옵션.
+
+```
+sudo docker start woowacrew_db
+```
+
+위 명령으로 woowacrew_db를 실행할 수 있다.
+
+4. `docker ps`
+
+현재 실행중인 도커 컨테이너를 확인할 수 있는 명령.
+
+`-a` 옵션으로 정지된 컨테이너까지 모두 확인할 수 있다.
+
