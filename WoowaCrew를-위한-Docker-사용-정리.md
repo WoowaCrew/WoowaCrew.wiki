@@ -87,3 +87,43 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io
 `snap install docker`로 간단히 도커를 설치할 수 있다. 이때, `18.06.1-ce`버전으로 도커가 설치된다.
 
 ## Docker 기본 CLI 정리
+
+> Woowacrew를 가동하기 위한 기본 도커 CLI
+
+1. `docker run <image:tag>`
+
+docker run은 컨테이너를 실행하기 위한 방법이다. 기존에 있는 이미지나 만약 로컬에 이미지가 없다면 dockerhub에서 해당 이미지를 찾아 실행한다.
+
+※ woowacrew_db 실행 `mysql:8.0.18`
+
+```
+docker run -d -p 3306:3306 \
+	--name woowacrew_db \
+	-e MYSQL_ROOT_PASSWORD=<root 패스워드> \
+	-e MYSQL_USER=<user> \
+	-e MYSQL_PASSWORD=<password> \
+	-e MYSQL_DATABASE=<db명> \
+	mysql:8.0.18
+```
+위와 같이 실행할 수 있다. 이때 `-d`, `-p`, `-e` 등의 옵션이 사용되었다.
+
+1. `-d`
+
+해당 컨테이너를 백그라운드에서 실행하는 옵션.
+
+2. `-p`
+
+host의 포트와 컨테이너 내부의 포트를 매핑하는 옵션. `-p` 옵션으로 컨테이너 내부 포트를 연결하지 않으면 네트워크적으로 접근하기 어려우므로 host의 포트와 연결하는 옵션. `-p 3306:3306`은 컨테이너 내부의 3306과 host의 3306을 매핑한다는 의미이다. (전자가 host 포트, 후자가 컨테이너 내부 포트)
+
+3. `--name`
+
+컨테이너에 이름을 부여하는 옵션. 이름을 부여하지 않으면 임의로 컨테이너 이름을 부여하므로 기억할 수 있는 이름을 부여하는 것이 좋다.
+
+4. `-e`
+
+컨테이너에 환경변수를 부여하는 옵션. 각 이미지마다 적용되는 환경변수가 따로 있을 수 있으므로 확인하고 사용하는 것이 좋다.
+
+mysql image 참고: [https://hub.docker.com/_/mysql](https://hub.docker.com/_/mysql)
+
+2. `docker exec`
+
