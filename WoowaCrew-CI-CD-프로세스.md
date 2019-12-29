@@ -17,6 +17,12 @@ release 브랜치에 새롭게 push 되었을 때 다음과 같은 작업으로 
 3. build해서 도출된 jar 파일을 배포용 EC2의 `/home/ubuntu/woowacrew/app`위치에 전달한다.
 4. 배포용 EC2의 `/home/ubuntu/woowacrew`에 위치한 배포용 스크립트인 `deploy.sh`를 실행하여 jar를 배포한다.
 
+### 배포 참고
+
+1. EC2-WoowaCrew-CI EC2 인스턴스는 `woowacrew_ci`라는 이름의 docker 컨테이너가 동작해야 CI가 작동한다. 또한 `woowacrew_ci` 이름의 volume을 매핑하여 사용하고 있다.
+2. EC2-WoowaCrew-dev EC2 인스턴스는 배포용 인스턴스이다. 해당 EC2 인스턴스는 `woowacrew_db`라는 이름의 docker 컨테이너가 동작하고 있다. `woowacrew_db`는 `mysql:8.0.18` 이미지를 사용하였으며 해당 컨테이너가 동작하지 않으면 `production` 프로파일로 WoowaCrew 앱이 동작할 수 없다.
+3. WoowaCrew 앱은 Docker 컨테이너화하지 않고 EC2-WoowaCrew-dev 에서 jar를 실행하는 형태로 배포하고 있다.
+
 ## 설정파일 관리
 
 DB url, username, password, github oauth id, secret 등은 github에 공개하면 보안상 문제가 생길 수 있는 민감정보입니다.
