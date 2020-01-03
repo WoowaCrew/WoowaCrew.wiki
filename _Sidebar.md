@@ -11,8 +11,6 @@
 * [공통](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D%5D-%EC%9C%A0%EC%A0%80-(%EA%B3%B5%ED%86%B5))
 * [관리자](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D%5D-%EC%9C%A0%EC%A0%80-(%EA%B4%80%EB%A6%AC%EC%9E%90))
 
-### [추가하고 싶은 기능](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D%5D-%EC%B6%94%EA%B0%80-%ED%95%A0-%EA%B8%B0%EB%8A%A5)
-
 ## 데일리
 ### 1주차
 * [2019.11.27(수)](https://github.com/WoowaCrew/WoowaCrew/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%5D-2019.11.27(%EC%88%98))
