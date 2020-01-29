@@ -1,4 +1,6 @@
-## WoowaCrew
+## WoowaCrew 2
+
+## WoowaCrew 1
 * [우리팀 규칙](https://github.com/WoowaCrew/WoowaCrew/wiki/%5BWoowaCrew%5D-%EC%9A%B0%EB%A6%AC%ED%8C%80-%EA%B7%9C%EC%B9%99)
 * [코드 컨벤션](https://github.com/WoowaCrew/WoowaCrew/wiki/%5BWoowaCrew%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 * [기능 구현 목록]()
