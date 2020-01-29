@@ -1,5 +1,18 @@
+# WoowaCrew
+
+> 우아한테크코스 크루들의 소통 공간을 제공하기 위한 서비스 입니다.
+
+### 로그
+- `19.11.26 ~ 19.12.27` 우아한테크코스 1기 레벨4 프로젝트 주제로 선정되어 팀 프로젝트로 진행합니다.
+- `19.12.27 ~ 진행중` 프론트 전체를 변경 합니다. (바닐라 -> Vue 적용)
+
+### 크루 소개
+
 ### 규칙
 
-1. 브랜치 전략은 [해당 링크](http://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)를 참고 해주세요.
+1. 브랜치 전략은 [해당 링크](http://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)를 참고 합니다.
 2. 모든 커밋은 [Udacity Git Commit Message Style Guide](https://udacity.github.io/git-styleguide/)를 따릅니다.
-3. PR은 모든 테스트가 통과하며, 1명 이상의 리뷰가 필요 합니다.
+3. 이슈는 칸반보드에 등록 합니다.
+3. PR은 모든 테스트가 통과 해야 하며, 1명 이상의 리뷰가 필요 합니다.
+
+### 진행 상황
