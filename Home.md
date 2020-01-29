@@ -13,9 +13,9 @@
 
 > 가나다 순으로 정렬 합니다.
 
-1기 - { [김효재 (효오)](https://github.com/hyojaekim), [박경철 (철시)](https://github.com/pkch93), [반선호 (쉐이크반)](https://github.com/vsh123), [송원근 (히브리)](https://github.com/yk1028), [정현수 (지노)](https://github.com/hyunssooo) }
+1기 { [김효재 (효오)](https://github.com/hyojaekim), [박경철 (철시)](https://github.com/pkch93), [반선호 (쉐이크반)](https://github.com/vsh123), [송원근 (히브리)](https://github.com/yk1028), [정현수 (지노)](https://github.com/hyunssooo) }
 
-1기 신입 - { [전성모 (마틴)](https://github.com/oeeen) }
+1기 신입 { [전성모 (마틴)](https://github.com/oeeen) }
 
 ---
 
