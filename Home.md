@@ -15,6 +15,16 @@
 
 1기 신입 { [전성모 (마틴)](https://github.com/oeeen) }
 
+### 기술 스택
+
+```
+BACKEND : SpringBoot
+FRONTEND : Vue.js
+SOURCE VERSION CONTROL : Git
+REPOSITORY : Github
+ISSUE TRACKER : Github Issues
+```
+
 ### 규칙
 
 1. 브랜치 전략은 [해당 링크](http://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)를 참고 합니다.
