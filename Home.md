@@ -18,13 +18,13 @@
 ### 기술 스택
 
 ```
-BACKEND : SpringBoot 2.1.6.RELEASE
-FRONTEND : Vue.js
-DATABASE : MySQL 8.0.18
+Backend : SpringBoot 2.1.6.RELEASE
+Frontend : Vue.js
+Database : MySQL 8.0.18
 AWS : EC2
-SOURCE VERSION CONTROL : Git
-REPOSITORY : Github
-ISSUE TRACKER : Github Issues
+Source version control : Git
+Repository : Github
+Issue tracker : Github Issues
 ```
 
 ### 규칙
