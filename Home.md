@@ -27,6 +27,14 @@ Repository : Github
 Issue tracker : Github Issues
 ```
 
+### 빌드 방법
+
+- WoowaCrew는 WEB/WAS 분리없이 통해 서버를 배포하고 있습니다.
+
+1. 프로젝트 안의 `frontend`폴더 안에서 Front관련 작업을 진행합니다.
+2. frontend 작업이 끝나면 빌드(`npm run build`)를 통해 `src/main/java/resources/static`안에 빌드된 정적파일들이 저장이됩니다.
+3. 그 후 SpringBootApplication 실행을 통해 어플리케이션을 구동합니다.
+
 ### 규칙
 
 1. 브랜치 전략은 [해당 링크](http://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)를 참고 합니다.
