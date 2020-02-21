@@ -13,6 +13,9 @@
 ### Git 전략 (git flow)
 - [git 전략](http://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)
 
+### PR 날리기 전에
+- sh /git-hooks/setup.sh (push 하기전에 빌드하고 정상적으로 돌아가는지 확인하고 push하게 된다.)
+
 ### PR 규칙
 - PR은 이슈 단위로 가져간다.
  - 이슈는 가능한 에러가 발생하지 않는 최소 단위로 가져간다.
