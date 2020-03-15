@@ -42,7 +42,7 @@ Issue tracker : Github Issues
 3. 이슈는 [칸반보드](https://github.com/WoowaCrew/WoowaCrew/projects)에 등록 합니다.
 3. PR은 모든 테스트가 통과 해야 하며, 1명 이상의 리뷰가 필요 합니다.
 
-### 현재 제공하는 기능(2020.02.01 기준)
+### 현재 제공하는 기능(2020.03.14 기준)
 - 게시판
 ```
   - 자유게시판 
